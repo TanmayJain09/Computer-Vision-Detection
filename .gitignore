@@ -1,0 +1,11 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python bytecode (all subdirectories)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment / secrets
+.env
